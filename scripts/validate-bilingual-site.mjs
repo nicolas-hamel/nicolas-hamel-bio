@@ -10,6 +10,7 @@ const pagePairs = [
   ["/central-monitoring-industrial-infrastructure-africa/", "/fr/supervision-centralisee-industrie-infrastructures-afrique/"],
   ['/', '/fr/'],
   ['/panorama-suite-africa/', '/fr/panorama-suite-afrique/'],
+  ['/ai-scada-bms-configuration/', '/fr/ia-configuration-scada-gtb/'],
   ['/west-africa/', '/fr/afrique-de-l-ouest/'],
   ['/central-africa/', '/fr/afrique-centrale/'],
   ['/east-africa/', '/fr/afrique-de-l-est/'],

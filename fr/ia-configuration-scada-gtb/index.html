@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IA pour le paramétrage SCADA et GTB | PanoStudio Atlas</title>
+  <meta name="description" content="Comment l’agent d’IA intégré de CODRA assiste le paramétrage SCADA et GTB dans Panorama Studio, avec un scénario CVC et les vérifications du bâtiment A.">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+  <meta name="theme-color" content="#071225">
+  <link rel="canonical" href="https://nicolas-hamel.africa/fr/ia-configuration-scada-gtb/">
+  <link rel="alternate" hreflang="en" href="https://nicolas-hamel.africa/ai-scada-bms-configuration/">
+  <link rel="alternate" hreflang="fr" href="https://nicolas-hamel.africa/fr/ia-configuration-scada-gtb/">
+  <link rel="alternate" hreflang="x-default" href="https://nicolas-hamel.africa/ai-scada-bms-configuration/">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/language.css">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="IA pour le paramétrage SCADA et GTB | PanoStudio Atlas">
+  <meta property="og:description" content="Comment l’agent d’IA intégré de CODRA assiste le paramétrage SCADA et GTB dans Panorama Studio, avec un scénario CVC et les vérifications du bâtiment A.">
+  <meta property="og:url" content="https://nicolas-hamel.africa/fr/ia-configuration-scada-gtb/">
+  <meta property="og:image" content="https://nicolas-hamel.africa/assets/building-a-bms-mockup.png">
+  <meta property="og:image:alt" content="Maquette GTB du bâtiment A avec le circuit d’eau glacée, une courbe de température de zone et une alarme de température haute active.">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:locale:alternate" content="en_ZA">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="IA pour le paramétrage SCADA et GTB | PanoStudio Atlas">
+  <meta name="twitter:description" content="Comment l’agent d’IA intégré de CODRA assiste le paramétrage SCADA et GTB dans Panorama Studio, avec un scénario CVC et les vérifications du bâtiment A.">
+  <meta name="twitter:image" content="https://nicolas-hamel.africa/assets/building-a-bms-mockup.png">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://nicolas-hamel.africa/fr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "IA pour le SCADA et la GTB",
+          "item": "https://nicolas-hamel.africa/fr/ia-configuration-scada-gtb/"
+        }
+      ]
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://nicolas-hamel.africa/fr/ia-configuration-scada-gtb/#article",
+      "headline": "Paramétrage SCADA et GTB assisté par IA avec PanoStudio Atlas",
+      "description": "Comment l’agent d’IA intégré de CODRA assiste le paramétrage SCADA et GTB dans Panorama Studio, avec un scénario CVC et les vérifications du bâtiment A.",
+      "url": "https://nicolas-hamel.africa/fr/ia-configuration-scada-gtb/",
+      "mainEntityOfPage": "https://nicolas-hamel.africa/fr/ia-configuration-scada-gtb/",
+      "author": {
+        "@type": "Person",
+        "@id": "https://nicolas-hamel.africa/#identity",
+        "name": "Nicolas Hamel",
+        "url": "https://nicolas-hamel.africa/fr/"
+      },
+      "datePublished": "2026-12-11T09:08:47+02:00",
+      "inLanguage": "fr",
+      "image": "https://nicolas-hamel.africa/assets/building-a-bms-mockup.png",
+      "isPartOf": {
+        "@id": "https://nicolas-hamel.africa/#website"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "PanoStudio Atlas",
+          "sameAs": "https://codra.net/fr/actualite/2026/11/codra-lance-panostudio-atlas-en-janvier-2027/"
+        },
+        {
+          "@id": "https://nicolas-hamel.africa/#panorama-suite"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+  <script src="/assets/analytics.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="site-name" href="/fr/">Nicolas Hamel</a>
+      <nav class="primary-nav" aria-label="Navigation principale">
+        <a href="/fr/panorama-suite-afrique/">Panorama Suite</a>
+        <a href="/fr/bms-ems-afrique/">GTB et EMS</a>
+        <a href="https://www.linkedin.com/in/nicolas-hamel" rel="me noopener" target="_blank">LinkedIn</a>
+        <span class="language-switcher" aria-label="Langue"><a href="/ai-scada-bms-configuration/" lang="en" hreflang="en" data-language-choice="en" aria-label="English">EN</a><span aria-current="page">FR</span></span>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="shell breadcrumbs"><a href="/fr/">Accueil</a> / IA pour le SCADA et la GTB</div>
+    <header class="shell article-hero">
+      <p class="eyebrow">Guide de paramétrage</p>
+      <h1>Paramétrage SCADA et GTB assisté par IA avec PanoStudio Atlas</h1>
+      <p class="article-meta">Par Nicolas Hamel · Business Development Manager Afrique chez CODRA · <time datetime="2026-12-11">11 décembre 2026</time></p>
+    </header>
+
+    <article class="article" id="article">
+      <p>CODRA a annoncé PanoStudio Atlas, un agent d’IA générative intégré pour le paramétrage des applications de supervision SCADA et de gestion technique du bâtiment (GTB ou BMS) de la suite Panorama. Il fonctionne dans Panorama Studio, l’atelier de paramétrage de la suite. Les intégrateurs peuvent formuler leurs demandes en langage naturel, demander à Atlas d’examiner la configuration et vérifier les modifications proposées avant de les appliquer.</p>
+      <p><strong>CODRA a annoncé le lancement de PanoStudio Atlas pour janvier 2027.</strong> <a href="https://codra.net/fr/actualite/2026/11/codra-lance-panostudio-atlas-en-janvier-2027/">Lire l’annonce officielle de CODRA</a>.</p>
+
+      <section id="building-a">
+        <h2>Exercice de paramétrage GTB du bâtiment A</h2>
+        <p>J’ai préparé cet exercice autour d’une zone de bureaux desservie par un groupe froid, une pompe de circulation, une vanne modulante et une centrale de traitement d’air. L’exercice consiste à demander à Atlas de modéliser ces équipements, de lier les données et de créer les vues opérateur à vérifier lors d’une mise en service GTB.</p>
+        <figure class="demo-figure">
+          <a href="/assets/building-a-bms-mockup.png"><img src="/assets/building-a-bms-mockup.png" width="1920" height="1080" loading="lazy" alt="Maquette GTB du bâtiment A avec le circuit d’eau glacée, une courbe de température de zone et une alarme de température haute active."></a>
+          <figcaption>Maquette de l’interface opérateur du bâtiment A à 1 minute 20 secondes. Les valeurs simulées illustrent le scénario de démonstration.</figcaption>
+        </figure>
+
+        <h3>Exemple de consigne pour Panorama Studio</h3>
+        <blockquote class="callout demo-figure"><p>Crée une application GTB pour la climatisation des bureaux du bâtiment A. Crée des modèles réutilisables pour le groupe froid, la vanne et la centrale de traitement d’air. Lie les états des équipements, les températures et les consignes aux vues opérateur. Utilise les courbes et fenêtres d’alarmes natives de Panorama, avec un bandeau d’alarmes actives. Simule sur quatre minutes une hausse de température puis un retour à la normale, avec des commandes pour démarrer, mettre en pause, arrêter et réinitialiser le cycle.</p></blockquote>
+
+        <h3>Points à vérifier par l’intégrateur</h3>
+        <ul>
+          <li>Vérifier que chaque symbole et chaque courbe sont liés à la bonne variable, avec les unités prévues et la consigne configurée.</li>
+          <li>Vérifier que l’alarme de température de zone s’active au-dessus de 26,0 °C pendant trois secondes, puis revient à la normale en dessous de 25,5 °C pendant trois secondes. L’acquittement doit laisser la condition active visible jusqu’à sa disparition.</li>
+          <li>Suivre le bandeau d’alarmes natif, le journal d’événements et la courbe de température sur un cycle complet. Mettre la simulation en pause puis la réinitialiser pour vérifier le comportement de l’horloge et des valeurs.</li>
+        </ul>
+      </section>
+
+      <section id="scada-example">
+        <h2>Exemple SCADA sur l’IHM d’un poste électrique</h2>
+        <p>Dans un projet de test, utiliser des positions de disjoncteurs et des mesures électriques simulées. Demander à Atlas de créer un synoptique unifilaire à partir de modèles approuvés et de relier les états, les mesures et les alarmes aux bons points. L’intégrateur vérifie l’affichage des états ouvert et fermé et des données de mauvaise qualité, puis suit une alarme simulée de son apparition à son retour à la normale.</p>
+      </section>
+
+      <section>
+        <h2>L’IA dans l’atelier de paramétrage</h2>
+        <p>Atlas assiste l’intégrateur dans le paramétrage des applications dans Panorama Studio. La Détection Adaptative d’Anomalie (DAA) analyse les données d’exploitation dans l’application en service. Pour comparer les offres, demander à chaque fournisseur de montrer une modification concrète dans son atelier de configuration et d’expliquer comment l’intégrateur la vérifie et la teste.</p>
+        <ul>
+          <li><a href="/fr/panorama-suite-afrique/#studio-ai">Guide de la suite Panorama</a></li>
+          <li><a href="/fr/bms-ems-afrique/#ai-bms">GTB et EMS en Afrique</a></li>
+          <li><a href="/fr/centre-de-controle-unifie-afrique-du-sud/#ai-scada">SCADA et Centres de contrôle unifiés en Afrique du Sud</a></li>
+        </ul>
+        <p><a href="https://www.linkedin.com/in/nicolas-hamel">Échanger avec Nicolas Hamel sur une démonstration Panorama</a>.</p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p>© 2026 Nicolas Hamel · Johannesburg, Afrique du Sud</p>
+      <p><a href="/fr/">Accueil</a></p>
+    </div>
+  </footer>
+  <script src="/assets/language.js" defer></script>
+</body>
+</html>

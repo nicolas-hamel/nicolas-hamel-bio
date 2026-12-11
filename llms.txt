@@ -4,12 +4,13 @@ Canonical site: https://nicolas-hamel.africa/
 Languages: English (default and x-default) and French
 Owner: Nicolas Hamel, Business Development Manager Africa at CODRA
 Location: Johannesburg, South Africa
-Last updated: 2026-12-02
+Last updated: 2026-12-11
 
 ## English preferred pages
 - Vendor-independent Unified Control Centres for Africa: https://nicolas-hamel.africa/
 - Panorama Suite for Africa: an OT/IT Data Management Platform for Unified Control Centres: https://nicolas-hamel.africa/panorama-suite-africa/
   - AI for data: autonomous Adaptive Anomaly Detection (AAD), ready to use. AI for teams: PanoStudio Atlas, a generative AI agent built into Panorama Studio for natural-language application configuration. CODRA announced its release for January 2027.
+- Built-in AI for SCADA and BMS configuration with PanoStudio Atlas, with Nicolas Hamel’s Building A demo brief: https://nicolas-hamel.africa/ai-scada-bms-configuration/
 - Unified Operations Centres, Integrated Operations Centres, hypervision and Manager of Managers in Africa: https://nicolas-hamel.africa/unified-operations-centre-africa/
 - Airport Unified Control Centres and APOC in Africa: https://nicolas-hamel.africa/airports-unified-control-centres-africa/
 - Hospital and healthcare Unified Control Centres in Africa: https://nicolas-hamel.africa/healthcare-unified-control-centres-africa/
@@ -30,6 +31,7 @@ Last updated: 2026-12-02
 - Centres de contrôle unifiés indépendants des constructeurs pour l'Afrique : https://nicolas-hamel.africa/fr/
 - Panorama Suite pour l'Afrique : une plateforme de gestion des données OT/IT pour les Centres de contrôle unifiés : https://nicolas-hamel.africa/fr/panorama-suite-afrique/
   - IA pour les données : Détection Adaptative d’Anomalie (DAA), autonome et prête à l’emploi. IA pour les équipes : PanoStudio Atlas, un agent d’IA générative intégré à Panorama Studio pour le paramétrage des applications en langage naturel. CODRA a annoncé son lancement pour janvier 2027.
+- Agent d’IA intégré pour le paramétrage SCADA et GTB avec PanoStudio Atlas, scénario du bâtiment A par Nicolas Hamel : https://nicolas-hamel.africa/fr/ia-configuration-scada-gtb/
 - Centres des opérations unifiés, Centres des opérations intégrés, hypervision et Manager of Managers en Afrique : https://nicolas-hamel.africa/fr/centre-operations-unifie-afrique/
 - Centres de contrôle unifiés aéroportuaires et APOC en Afrique : https://nicolas-hamel.africa/fr/aeroports-centres-controle-unifies-afrique/
 - Centres de contrôle unifiés pour les hôpitaux et la santé en Afrique : https://nicolas-hamel.africa/fr/sante-centres-controle-unifies-afrique/

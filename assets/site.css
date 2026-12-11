@@ -167,6 +167,10 @@ h3 { margin: 0 0 10px; font-size: 1.15rem; }
 .article h3 { margin-top: 30px; }
 .article p, .article li { color: #d6def0; }
 .article .lead { color: var(--muted); }
+.article :is(#building-a, #scada-example, #ai-bms) { scroll-margin-top: 6rem; }
+.article .demo-figure { margin: 1.5rem 0; }
+.article .demo-figure img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 12px; }
+.article .demo-figure figcaption { margin-top: .65rem; color: var(--muted); }
 .article .wide { width: min(var(--max), calc(100vw - 40px)); margin-left: 50%; transform: translateX(-50%); }
 .toc { padding: 20px 24px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; }
 .toc strong { display: block; margin-bottom: 8px; }

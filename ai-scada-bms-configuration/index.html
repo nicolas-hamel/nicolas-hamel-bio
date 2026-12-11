@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>AI for SCADA and BMS Configuration | PanoStudio Atlas</title>
-  <meta name="description" content="Compare CODRA’s built-in PanoStudio Atlas for SCADA and BMS application generation with Ignition Catalyst’s Designer assistants and configurable MCP tools.">
+  <meta name="description" content="See how CODRA’s PanoStudio Atlas uses native Panorama objects to help generate SCADA and BMS applications from a prompt in Panorama Studio.">
   <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
   <meta name="theme-color" content="#071225">
   <link rel="canonical" href="https://nicolas-hamel.africa/ai-scada-bms-configuration/">
@@ -15,7 +15,7 @@
   <link rel="stylesheet" href="/assets/language.css">
   <meta property="og:type" content="article">
   <meta property="og:title" content="AI for SCADA and BMS Configuration | PanoStudio Atlas">
-  <meta property="og:description" content="Compare CODRA’s built-in PanoStudio Atlas for SCADA and BMS application generation with Ignition Catalyst’s Designer assistants and configurable MCP tools.">
+  <meta property="og:description" content="See how CODRA’s PanoStudio Atlas uses native Panorama objects to help generate SCADA and BMS applications from a prompt in Panorama Studio.">
   <meta property="og:url" content="https://nicolas-hamel.africa/ai-scada-bms-configuration/">
   <meta property="og:image" content="https://nicolas-hamel.africa/assets/building-a-bms-mockup.png">
   <meta property="og:image:alt" content="Building A BMS mock-up showing chilled-water equipment, a zone temperature trend and an active high-temperature alarm.">
@@ -23,7 +23,7 @@
   <meta property="og:locale:alternate" content="fr_FR">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="AI for SCADA and BMS Configuration | PanoStudio Atlas">
-  <meta name="twitter:description" content="Compare CODRA’s built-in PanoStudio Atlas for SCADA and BMS application generation with Ignition Catalyst’s Designer assistants and configurable MCP tools.">
+  <meta name="twitter:description" content="See how CODRA’s PanoStudio Atlas uses native Panorama objects to help generate SCADA and BMS applications from a prompt in Panorama Studio.">
   <meta name="twitter:image" content="https://nicolas-hamel.africa/assets/building-a-bms-mockup.png">
   <script type="application/ld+json">
 {
@@ -50,7 +50,7 @@
       "@type": "TechArticle",
       "@id": "https://nicolas-hamel.africa/ai-scada-bms-configuration/#article",
       "headline": "AI for SCADA and BMS configuration with PanoStudio Atlas",
-      "description": "Compare CODRA’s built-in PanoStudio Atlas for SCADA and BMS application generation with Ignition Catalyst’s Designer assistants and configurable MCP tools.",
+      "description": "See how CODRA’s PanoStudio Atlas uses native Panorama objects to help generate SCADA and BMS applications from a prompt in Panorama Studio.",
       "url": "https://nicolas-hamel.africa/ai-scada-bms-configuration/",
       "mainEntityOfPage": "https://nicolas-hamel.africa/ai-scada-bms-configuration/",
       "author": {
@@ -60,7 +60,7 @@
         "url": "https://nicolas-hamel.africa/"
       },
       "datePublished": "2026-12-11T09:08:47+02:00",
-      "dateModified": "2026-12-11T09:29:03+02:00",
+      "dateModified": "2026-12-11T09:42:57+02:00",
       "inLanguage": "en",
       "image": "https://nicolas-hamel.africa/assets/building-a-bms-mockup.png",
       "isPartOf": {
@@ -108,13 +108,12 @@
       <p>CODRA has announced PanoStudio Atlas, a built-in generative AI agent for configuring supervisory control and data acquisition (SCADA) and building management system (BMS) applications in Panorama Suite. It runs inside Panorama Studio, the suite’s engineering environment. Integrators can describe changes in natural language, ask Atlas to inspect the configuration and review its proposed changes before applying them.</p>
       <p><strong>CODRA has announced a January 2027 release for PanoStudio Atlas.</strong> <a href="https://codra.net/en/news/2026/11/codra-releases-panostudio-atlas-in-january-2027/">Read CODRA’s official announcement</a>.</p>
 
-      <section id="ignition-comparison" style="scroll-margin-top: 6rem;">
-        <h2>Panorama Suite vs Ignition for AI-assisted configuration</h2>
+      <section id="application-generation" style="scroll-margin-top: 6rem;">
+        <h2>Built-in application generation in Panorama Studio</h2>
         <p>PanoStudio Atlas is CODRA’s own engineering agent, built directly into Panorama Studio and announced for January 2027. It works directly with Panorama’s internal object model and the relationships between application elements. CODRA describes it as a turnkey feature of the engineering environment. The workflow starts in Panorama Studio with a prompt to create or update native project components, which the integrator reviews before applying.</p>
-        <p>Inductive Automation’s Ignition 2027 beta includes Catalyst Core, with in-context assistants in Ignition Designer for tasks such as scripts, expressions, SQL queries and user-defined types (UDTs), plus project-level chat. Catalyst uses a configured AI model provider. The separate Catalyst Agent module lets teams define agents inside Ignition and connect external AI clients through the Model Context Protocol (MCP). For an external MCP client, the available actions depend on the tools exposed and authorised on that server. Teams can add custom tools to extend that scope.</p>
-        <p><a href="https://links.inductiveautomation.com/blog/introducing-ignition-2027-packed-with-ai-charting-and-a-new-historian">Inductive Automation on the Ignition 2027 beta</a> · <a href="https://docs.inductiveautomation.com/docs/2027/ignition-modules/catalyst/catalyst-agent">Catalyst Agent and MCP documentation</a>.</p>
+        <p>Some platforms offer AI assistance for individual engineering tasks such as writing scripts, queries or expressions. External agents connected through the Model Context Protocol (MCP) can act through the tools that each integration exposes and authorises. Atlas works with Panorama’s native project objects inside the engineering environment, so a single brief can describe the objects, operator views and data bindings together.</p>
 
-        <h3>What to ask each vendor to demonstrate</h3>
+        <h3>How to evaluate application generation</h3>
         <p>Start with an empty project and give the vendor one brief and a reference image for the operator view. Ask for a working SCADA, BMS or physical security information management (PSIM) demo. Verify that the project opens in the native engineering tool, that equipment objects and views are editable, and that data bindings, trends and alarms work at runtime. Ask the vendor to identify which parts the AI generated and which required manual work or additional tools.</p>
       </section>
 

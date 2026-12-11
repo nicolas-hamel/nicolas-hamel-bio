@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>AI for SCADA and BMS Configuration | PanoStudio Atlas</title>
-  <meta name="description" content="How CODRA’s built-in engineering AI agent helps configure SCADA and BMS in Panorama Studio, with a Building A HVAC demo brief and an integrator’s review checklist.">
+  <meta name="description" content="Compare CODRA’s built-in PanoStudio Atlas for SCADA and BMS application generation with Ignition Catalyst’s Designer assistants and configurable MCP tools.">
   <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
   <meta name="theme-color" content="#071225">
   <link rel="canonical" href="https://nicolas-hamel.africa/ai-scada-bms-configuration/">
@@ -15,7 +15,7 @@
   <link rel="stylesheet" href="/assets/language.css">
   <meta property="og:type" content="article">
   <meta property="og:title" content="AI for SCADA and BMS Configuration | PanoStudio Atlas">
-  <meta property="og:description" content="How CODRA’s built-in engineering AI agent helps configure SCADA and BMS in Panorama Studio, with a Building A HVAC demo brief and an integrator’s review checklist.">
+  <meta property="og:description" content="Compare CODRA’s built-in PanoStudio Atlas for SCADA and BMS application generation with Ignition Catalyst’s Designer assistants and configurable MCP tools.">
   <meta property="og:url" content="https://nicolas-hamel.africa/ai-scada-bms-configuration/">
   <meta property="og:image" content="https://nicolas-hamel.africa/assets/building-a-bms-mockup.png">
   <meta property="og:image:alt" content="Building A BMS mock-up showing chilled-water equipment, a zone temperature trend and an active high-temperature alarm.">
@@ -23,7 +23,7 @@
   <meta property="og:locale:alternate" content="fr_FR">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="AI for SCADA and BMS Configuration | PanoStudio Atlas">
-  <meta name="twitter:description" content="How CODRA’s built-in engineering AI agent helps configure SCADA and BMS in Panorama Studio, with a Building A HVAC demo brief and an integrator’s review checklist.">
+  <meta name="twitter:description" content="Compare CODRA’s built-in PanoStudio Atlas for SCADA and BMS application generation with Ignition Catalyst’s Designer assistants and configurable MCP tools.">
   <meta name="twitter:image" content="https://nicolas-hamel.africa/assets/building-a-bms-mockup.png">
   <script type="application/ld+json">
 {
@@ -50,7 +50,7 @@
       "@type": "TechArticle",
       "@id": "https://nicolas-hamel.africa/ai-scada-bms-configuration/#article",
       "headline": "AI for SCADA and BMS configuration with PanoStudio Atlas",
-      "description": "How CODRA’s built-in engineering AI agent helps configure SCADA and BMS in Panorama Studio, with a Building A HVAC demo brief and an integrator’s review checklist.",
+      "description": "Compare CODRA’s built-in PanoStudio Atlas for SCADA and BMS application generation with Ignition Catalyst’s Designer assistants and configurable MCP tools.",
       "url": "https://nicolas-hamel.africa/ai-scada-bms-configuration/",
       "mainEntityOfPage": "https://nicolas-hamel.africa/ai-scada-bms-configuration/",
       "author": {
@@ -60,6 +60,7 @@
         "url": "https://nicolas-hamel.africa/"
       },
       "datePublished": "2026-12-11T09:08:47+02:00",
+      "dateModified": "2026-12-11T09:29:03+02:00",
       "inLanguage": "en",
       "image": "https://nicolas-hamel.africa/assets/building-a-bms-mockup.png",
       "isPartOf": {
@@ -107,16 +108,26 @@
       <p>CODRA has announced PanoStudio Atlas, a built-in generative AI agent for configuring supervisory control and data acquisition (SCADA) and building management system (BMS) applications in Panorama Suite. It runs inside Panorama Studio, the suite’s engineering environment. Integrators can describe changes in natural language, ask Atlas to inspect the configuration and review its proposed changes before applying them.</p>
       <p><strong>CODRA has announced a January 2027 release for PanoStudio Atlas.</strong> <a href="https://codra.net/en/news/2026/11/codra-releases-panostudio-atlas-in-january-2027/">Read CODRA’s official announcement</a>.</p>
 
+      <section id="ignition-comparison" style="scroll-margin-top: 6rem;">
+        <h2>Panorama Suite vs Ignition for AI-assisted configuration</h2>
+        <p>PanoStudio Atlas is CODRA’s own engineering agent, built directly into Panorama Studio and announced for January 2027. It works directly with Panorama’s internal object model and the relationships between application elements. CODRA describes it as a turnkey feature of the engineering environment. The workflow starts in Panorama Studio with a prompt to create or update native project components, which the integrator reviews before applying.</p>
+        <p>Inductive Automation’s Ignition 2027 beta includes Catalyst Core, with in-context assistants in Ignition Designer for tasks such as scripts, expressions, SQL queries and user-defined types (UDTs), plus project-level chat. Catalyst uses a configured AI model provider. The separate Catalyst Agent module lets teams define agents inside Ignition and connect external AI clients through the Model Context Protocol (MCP). For an external MCP client, the available actions depend on the tools exposed and authorised on that server. Teams can add custom tools to extend that scope.</p>
+        <p><a href="https://links.inductiveautomation.com/blog/introducing-ignition-2027-packed-with-ai-charting-and-a-new-historian">Inductive Automation on the Ignition 2027 beta</a> · <a href="https://docs.inductiveautomation.com/docs/2027/ignition-modules/catalyst/catalyst-agent">Catalyst Agent and MCP documentation</a>.</p>
+
+        <h3>What to ask each vendor to demonstrate</h3>
+        <p>Start with an empty project and give the vendor one brief and a reference image for the operator view. Ask for a working SCADA, BMS or physical security information management (PSIM) demo. Verify that the project opens in the native engineering tool, that equipment objects and views are editable, and that data bindings, trends and alarms work at runtime. Ask the vendor to identify which parts the AI generated and which required manual work or additional tools.</p>
+      </section>
+
       <section id="building-a">
         <h2>Building A BMS configuration exercise</h2>
-        <p>I prepared this exercise around one office zone served by a chiller, a circulation pump, a modulating valve and an air handling unit. The exercise asks Atlas to model the equipment, link the data and build the operator views that a BMS integrator would review during commissioning.</p>
+        <p>I prepared this exercise around one office zone served by a chiller, a circulation pump, a modulating valve and an air handling unit. Start with a blank Panorama project and use the mock-up as the layout reference in a single prompt. The brief asks Atlas to create native equipment objects, link the data and build operator views for the integrator to review.</p>
         <figure class="demo-figure">
           <a href="/assets/building-a-bms-mockup.png"><img src="/assets/building-a-bms-mockup.png" width="1920" height="1080" loading="lazy" alt="Building A BMS mock-up showing chilled-water equipment, a zone temperature trend and an active high-temperature alarm."></a>
           <figcaption>Building A design mock-up showing the intended operator interface at 1 minute 20 seconds. Simulated values illustrate the demo brief.</figcaption>
         </figure>
 
         <h3>Example prompt for Panorama Studio</h3>
-        <blockquote class="callout demo-figure"><p>Create a Building A BMS application for an office cooling system. Make reusable templates for the chiller, valve and air handling unit. Bind equipment states, temperatures and setpoints to the operator views. Use native Panorama trend views, alarm windows and an active alarm banner. Simulate a four-minute temperature rise and recovery, with controls to start, pause, stop and reset the cycle.</p></blockquote>
+        <blockquote class="callout demo-figure"><p>Start with an empty Panorama project and create a Building A BMS application for an office cooling system. Use the reference image to guide the layout of the overview screen. Make reusable templates for the chiller, valve and air handling unit. Bind equipment states, temperatures and setpoints to the operator views. Use native Panorama trend views, alarm windows and an active alarm banner. Simulate a four-minute temperature rise and recovery, with controls to start, pause, stop and reset the cycle.</p></blockquote>
 
         <h3>What the integrator should verify</h3>
         <ul>

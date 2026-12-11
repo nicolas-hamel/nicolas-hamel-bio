@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>IA pour le paramétrage SCADA et GTB | PanoStudio Atlas</title>
-  <meta name="description" content="Comment l’agent d’IA intégré de CODRA assiste le paramétrage SCADA et GTB dans Panorama Studio, avec un scénario CVC et les vérifications du bâtiment A.">
+  <meta name="description" content="Comparez PanoStudio Atlas, l’agent intégré de CODRA pour le SCADA et la GTB, aux assistants d’Ignition Designer et aux outils MCP configurables de Catalyst.">
   <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
   <meta name="theme-color" content="#071225">
   <link rel="canonical" href="https://nicolas-hamel.africa/fr/ia-configuration-scada-gtb/">
@@ -15,7 +15,7 @@
   <link rel="stylesheet" href="/assets/language.css">
   <meta property="og:type" content="article">
   <meta property="og:title" content="IA pour le paramétrage SCADA et GTB | PanoStudio Atlas">
-  <meta property="og:description" content="Comment l’agent d’IA intégré de CODRA assiste le paramétrage SCADA et GTB dans Panorama Studio, avec un scénario CVC et les vérifications du bâtiment A.">
+  <meta property="og:description" content="Comparez PanoStudio Atlas, l’agent intégré de CODRA pour le SCADA et la GTB, aux assistants d’Ignition Designer et aux outils MCP configurables de Catalyst.">
   <meta property="og:url" content="https://nicolas-hamel.africa/fr/ia-configuration-scada-gtb/">
   <meta property="og:image" content="https://nicolas-hamel.africa/assets/building-a-bms-mockup.png">
   <meta property="og:image:alt" content="Maquette GTB du bâtiment A avec le circuit d’eau glacée, une courbe de température de zone et une alarme de température haute active.">
@@ -23,7 +23,7 @@
   <meta property="og:locale:alternate" content="en_ZA">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="IA pour le paramétrage SCADA et GTB | PanoStudio Atlas">
-  <meta name="twitter:description" content="Comment l’agent d’IA intégré de CODRA assiste le paramétrage SCADA et GTB dans Panorama Studio, avec un scénario CVC et les vérifications du bâtiment A.">
+  <meta name="twitter:description" content="Comparez PanoStudio Atlas, l’agent intégré de CODRA pour le SCADA et la GTB, aux assistants d’Ignition Designer et aux outils MCP configurables de Catalyst.">
   <meta name="twitter:image" content="https://nicolas-hamel.africa/assets/building-a-bms-mockup.png">
   <script type="application/ld+json">
 {
@@ -50,7 +50,7 @@
       "@type": "TechArticle",
       "@id": "https://nicolas-hamel.africa/fr/ia-configuration-scada-gtb/#article",
       "headline": "Paramétrage SCADA et GTB assisté par IA avec PanoStudio Atlas",
-      "description": "Comment l’agent d’IA intégré de CODRA assiste le paramétrage SCADA et GTB dans Panorama Studio, avec un scénario CVC et les vérifications du bâtiment A.",
+      "description": "Comparez PanoStudio Atlas, l’agent intégré de CODRA pour le SCADA et la GTB, aux assistants d’Ignition Designer et aux outils MCP configurables de Catalyst.",
       "url": "https://nicolas-hamel.africa/fr/ia-configuration-scada-gtb/",
       "mainEntityOfPage": "https://nicolas-hamel.africa/fr/ia-configuration-scada-gtb/",
       "author": {
@@ -60,6 +60,7 @@
         "url": "https://nicolas-hamel.africa/fr/"
       },
       "datePublished": "2026-12-11T09:08:47+02:00",
+      "dateModified": "2026-12-11T09:29:03+02:00",
       "inLanguage": "fr",
       "image": "https://nicolas-hamel.africa/assets/building-a-bms-mockup.png",
       "isPartOf": {
@@ -107,16 +108,26 @@
       <p>CODRA a annoncé PanoStudio Atlas, un agent d’IA générative intégré pour le paramétrage des applications de supervision SCADA et de gestion technique du bâtiment (GTB ou BMS) de la suite Panorama. Il fonctionne dans Panorama Studio, l’atelier de paramétrage de la suite. Les intégrateurs peuvent formuler leurs demandes en langage naturel, demander à Atlas d’examiner la configuration et vérifier les modifications proposées avant de les appliquer.</p>
       <p><strong>CODRA a annoncé le lancement de PanoStudio Atlas pour janvier 2027.</strong> <a href="https://codra.net/fr/actualite/2026/11/codra-lance-panostudio-atlas-en-janvier-2027/">Lire l’annonce officielle de CODRA</a>.</p>
 
+      <section id="ignition-comparison" style="scroll-margin-top: 6rem;">
+        <h2>Panorama Suite et Ignition pour le paramétrage assisté par IA</h2>
+        <p>PanoStudio Atlas est l’agent de paramétrage développé par CODRA et intégré à Panorama Studio. Son lancement est annoncé pour janvier 2027. Il travaille directement avec le modèle objet interne de Panorama et les relations entre les éléments de l’application. CODRA le présente comme une fonctionnalité prête à l’emploi dans son atelier de paramétrage. L’intégrateur formule sa demande dans Panorama Studio pour créer ou modifier des composants natifs, puis examine les modifications avant de les appliquer.</p>
+        <p>La version bêta d’Ignition 2027 d’Inductive Automation comprend Catalyst Core. Ses assistants intégrés à Ignition Designer interviennent sur les scripts, les expressions, les requêtes SQL et les types de données définis par l’utilisateur (UDT). Un espace de dialogue couvre aussi des tâches à l’échelle du projet. Catalyst s’appuie sur un fournisseur de modèles d’IA configuré. Le module Catalyst Agent permet de créer des agents dans Ignition et de connecter des clients IA externes via le protocole MCP (Model Context Protocol). Les actions accessibles au client externe dépendent des outils exposés et autorisés sur le serveur MCP. Des outils personnalisés peuvent étendre ce périmètre.</p>
+        <p><a href="https://links.inductiveautomation.com/blog/introducing-ignition-2027-packed-with-ai-charting-and-a-new-historian">Présentation de la bêta Ignition 2027 par Inductive Automation</a> · <a href="https://docs.inductiveautomation.com/docs/2027/ignition-modules/catalyst/catalyst-agent">Documentation de Catalyst Agent et du protocole MCP</a>.</p>
+
+        <h3>Ce qu’il faut demander à chaque éditeur de démontrer</h3>
+        <p>Partez d’un projet vide et donnez à l’éditeur une seule consigne et une image de référence pour la vue opérateur. Demandez une démonstration fonctionnelle de supervision SCADA, de GTB ou de gestion de la sécurité physique (PSIM). Vérifiez que le projet s’ouvre dans l’atelier de paramétrage natif, que les objets et les vues sont modifiables et que les liaisons de données, les courbes et les alarmes fonctionnent à l’exécution. Demandez à l’éditeur de préciser ce que l’IA a généré et ce qui a demandé une intervention manuelle ou des outils supplémentaires.</p>
+      </section>
+
       <section id="building-a">
         <h2>Exercice de paramétrage GTB du bâtiment A</h2>
-        <p>J’ai préparé cet exercice autour d’une zone de bureaux desservie par un groupe froid, une pompe de circulation, une vanne modulante et une centrale de traitement d’air. L’exercice consiste à demander à Atlas de modéliser ces équipements, de lier les données et de créer les vues opérateur à vérifier lors d’une mise en service GTB.</p>
+        <p>J’ai préparé cet exercice autour d’une zone de bureaux desservie par un groupe froid, une pompe de circulation, une vanne modulante et une centrale de traitement d’air. L’exercice part d’un projet Panorama vide. Une seule consigne, accompagnée de la maquette pour guider la mise en page, demande à Atlas de créer les objets natifs, de lier les données et de construire les vues opérateur que l’intégrateur vérifiera.</p>
         <figure class="demo-figure">
           <a href="/assets/building-a-bms-mockup.png"><img src="/assets/building-a-bms-mockup.png" width="1920" height="1080" loading="lazy" alt="Maquette GTB du bâtiment A avec le circuit d’eau glacée, une courbe de température de zone et une alarme de température haute active."></a>
           <figcaption>Maquette de l’interface opérateur du bâtiment A à 1 minute 20 secondes. Les valeurs simulées illustrent le scénario de démonstration.</figcaption>
         </figure>
 
         <h3>Exemple de consigne pour Panorama Studio</h3>
-        <blockquote class="callout demo-figure"><p>Crée une application GTB pour la climatisation des bureaux du bâtiment A. Crée des modèles réutilisables pour le groupe froid, la vanne et la centrale de traitement d’air. Lie les états des équipements, les températures et les consignes aux vues opérateur. Utilise les courbes et fenêtres d’alarmes natives de Panorama, avec un bandeau d’alarmes actives. Simule sur quatre minutes une hausse de température puis un retour à la normale, avec des commandes pour démarrer, mettre en pause, arrêter et réinitialiser le cycle.</p></blockquote>
+        <blockquote class="callout demo-figure"><p>Pars d’un projet Panorama vide et crée une application GTB pour la climatisation des bureaux du bâtiment A. Utilise l’image de référence pour la mise en page du synoptique principal. Crée des modèles réutilisables pour le groupe froid, la vanne et la centrale de traitement d’air. Lie les états des équipements, les températures et les consignes aux vues opérateur. Utilise les courbes et fenêtres d’alarmes natives de Panorama, avec un bandeau d’alarmes actives. Simule sur quatre minutes une hausse de température puis un retour à la normale, avec des commandes pour démarrer, mettre en pause, arrêter et réinitialiser le cycle.</p></blockquote>
 
         <h3>Points à vérifier par l’intégrateur</h3>
         <ul>
